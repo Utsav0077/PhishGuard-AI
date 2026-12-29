@@ -1,0 +1,36 @@
+{
+  "source": "https://archive.ics.uci.edu/dataset/327/phishing+websites",
+  "sha256": "3bcf93b1612306537ee2737751f1bac185b2a77886ab376644c3bf0c7f7cb3e6",
+  "original_rows": 11055,
+  "features": 30,
+  "original_phishing": 4898,
+  "conflict_rows": 357,
+  "repeated_consistent_rows": 4977,
+  "unique_rows": 5721,
+  "train": 4576,
+  "test": 1145,
+  "train_phishing": 2364,
+  "test_phishing": 591,
+  "seed": 42,
+  "python": "3.12.16",
+  "sklearn": "1.8.0",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "scipy": "1.17.0",
+  "matplotlib": "3.10.8",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+}
+               model  accuracy  precision   recall       f1  roc_auc      fpr  tn  fp  fn  tp
+ Logistic regression  0.912664   0.918228 0.912014 0.915110 0.977054 0.086643 506  48  52 539
+       Decision tree  0.944978   0.945946 0.947547 0.946746 0.944892 0.057762 522  32  31 560
+       Random forest  0.960699   0.970690 0.952623 0.961571 0.994079 0.030686 537  17  28 563
+Soft-voting ensemble  0.952838   0.960549 0.947547 0.954003 0.991216 0.041516 531  23  31 560
+                    feature  mean_f1_drop       sd
+              URL_of_Anchor      0.126280 0.008350
+             SSLfinal_State      0.110086 0.005476
+              Prefix_Suffix      0.065278 0.006244
+              Links_in_tags      0.022044 0.002119
+                web_traffic      0.016888 0.003217
+     Links_pointing_to_page      0.009412 0.003927
+Domain_registeration_length      0.006713 0.001849
+          having_Sub_Domain      0.006580 0.002783
